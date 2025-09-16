@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bane Pus - The Watermelon Story</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <svg
+            width="40"
+            height="40"
+            viewBox="0 0 100 100"
+            class="watermelon-logo"
+          >
+            <defs>
+              <radialGradient id="watermelonGradient" cx="50%" cy="30%" r="70%">
+                <stop offset="0%" style="stop-color: #ff6b6b" />
+                <stop offset="70%" style="stop-color: #ee5a52" />
+                <stop offset="100%" style="stop-color: #c92a2a" />
+              </radialGradient>
+              <linearGradient
+                id="rindGradient"
+                x1="0%"
+                y1="0%"
+                x2="0%"
+                y2="100%"
+              >
+                <stop offset="0%" style="stop-color: #51cf66" />
+                <stop offset="50%" style="stop-color: #40c057" />
+                <stop offset="100%" style="stop-color: #37b24d" />
+              </linearGradient>
+            </defs>
+            <!-- Watermelon slice -->
+            <path
+              d="M 20 80 A 30 30 0 0 1 80 80 Z"
+              fill="url(#watermelonGradient)"
+            />
+            <!-- Green rind -->
+            <path
+              d="M 20 80 A 30 30 0 0 1 80 80 A 35 35 0 0 0 15 80 Z"
+              fill="url(#rindGradient)"
+            />
+            <!-- White layer -->
+            <path
+              d="M 20 80 A 30 30 0 0 1 80 80 A 32 32 0 0 0 18 80 Z"
+              fill="#f8f9fa"
+            />
+            <!-- Seeds -->
+            <ellipse cx="35" cy="65" rx="2" ry="3" fill="#2d3436" />
+            <ellipse cx="50" cy="60" rx="2" ry="3" fill="#2d3436" />
+            <ellipse cx="65" cy="67" rx="2" ry="3" fill="#2d3436" />
+            <ellipse cx="42" cy="72" rx="1.5" ry="2.5" fill="#2d3436" />
+            <ellipse cx="58" cy="70" rx="1.5" ry="2.5" fill="#2d3436" />
+          </svg>
+          <span class="logo-text">Bane Pus</span>
+        </div>
+        <div class="tagline">The Watermelon Chronicles</div>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#story" class="nav-link">Story</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+      <div class="container">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+          <div class="hero-content">
+            <h1 class="hero-title">Welcome to Bane's World</h1>
+            <p class="hero-subtitle">
+              Where watermelons meet adventure and friendship blooms in the most
+              unexpected ways
+            </p>
+            <button class="cta-button" onclick="scrollToStory()">
+              Discover the Story
+            </button>
+          </div>
+          <div class="hero-visual">
+            <svg
+              width="300"
+              height="300"
+              viewBox="0 0 300 300"
+              class="hero-watermelon"
+            >
+              <defs>
+                <radialGradient
+                  id="heroWatermelonGradient"
+                  cx="50%"
+                  cy="30%"
+                  r="70%"
+                >
+                  <stop offset="0%" style="stop-color: #ff6b6b" />
+                  <stop offset="70%" style="stop-color: #ee5a52" />
+                  <stop offset="100%" style="stop-color: #c92a2a" />
+                </radialGradient>
+                <linearGradient
+                  id="heroRindGradient"
+                  x1="0%"
+                  y1="0%"
+                  x2="0%"
+                  y2="100%"
+                >
+                  <stop offset="0%" style="stop-color: #51cf66" />
+                  <stop offset="50%" style="stop-color: #40c057" />
+                  <stop offset="100%" style="stop-color: #37b24d" />
+                </linearGradient>
+              </defs>
+              <!-- Main watermelon -->
+              <circle
+                cx="150"
+                cy="150"
+                r="120"
+                fill="url(#heroWatermelonGradient)"
+              />
+              <!-- Green rind -->
+              <circle cx="150" cy="150" r="140" fill="url(#heroRindGradient)" />
+              <circle
+                cx="150"
+                cy="150"
+                r="120"
+                fill="url(#heroWatermelonGradient)"
+              />
+              <!-- White layer -->
+              <circle
+                cx="150"
+                cy="150"
+                r="130"
+                fill="#f8f9fa"
+                fill-opacity="0.3"
+              />
+              <circle
+                cx="150"
+                cy="150"
+                r="120"
+                fill="url(#heroWatermelonGradient)"
+              />
+              <!-- Seeds pattern -->
+              <g class="seeds">
+                <ellipse cx="120" cy="120" rx="4" ry="6" fill="#2d3436" />
+                <ellipse cx="180" cy="130" rx="4" ry="6" fill="#2d3436" />
+                <ellipse cx="150" cy="100" rx="4" ry="6" fill="#2d3436" />
+                <ellipse cx="130" cy="170" rx="4" ry="6" fill="#2d3436" />
+                <ellipse cx="170" cy="180" rx="4" ry="6" fill="#2d3436" />
+                <ellipse cx="110" cy="150" rx="3" ry="5" fill="#2d3436" />
+                <ellipse cx="190" cy="160" rx="3" ry="5" fill="#2d3436" />
+                <ellipse cx="160" cy="140" rx="3" ry="5" fill="#2d3436" />
+              </g>
+            </svg>
+          </div>
+        </section>
+
+        <!-- Story Section -->
+        <section id="story" class="story-section">
+          <div class="section-header">
+            <h2 class="section-title">The Watermelon Story</h2>
+            <p class="section-subtitle">
+              A tale of friendship, perseverance, and the sweetest fruit
+            </p>
+          </div>
+          <div class="story-content">
+            <div class="story-card">
+              <h3>Chapter 1: The Beginning</h3>
+              <p>
+                It all started on a sunny summer day when Bane Pus discovered
+                his first watermelon. Little did he know, this simple fruit
+                would change his life forever.
+              </p>
+            </div>
+            <div class="story-card">
+              <h3>Chapter 2: The Journey</h3>
+              <p>
+                Through trials and adventures, Bane learned that the sweetest
+                things in life often come from the most unexpected places. His
+                bond with watermelons grew stronger each day.
+              </p>
+            </div>
+            <div class="story-card">
+              <h3>Chapter 3: The Legend</h3>
+              <p>
+                Today, Bane Pus continues to share his love for watermelons with
+                the world, inspiring others to find their own sweet adventures
+                in life.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section">
+          <div class="section-header">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">Moments captured in time</p>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <div class="placeholder-image">🍉</div>
+              <p>First watermelon encounter</p>
+            </div>
+            <div class="gallery-item">
+              <div class="placeholder-image">🌱</div>
+              <p>Growing the garden</p>
+            </div>
+            <div class="gallery-item">
+              <div class="placeholder-image">🎉</div>
+              <p>Celebrating the harvest</p>
+            </div>
+            <div class="gallery-item">
+              <div class="placeholder-image">👥</div>
+              <p>Sharing with friends</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Bane Pus</h4>
+            <p>Living life one watermelon at a time</p>
+          </div>
+          <div class="footer-section">
+            <h4>Connect</h4>
+            <div class="social-links">
+              <a href="#" class="social-link">Instagram</a>
+              <a href="#" class="social-link">Twitter</a>
+              <a href="#" class="social-link">Email</a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Quote</h4>
+            <p>
+              "Life is like a watermelon - sweet on the inside, green on the
+              outside"
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Bane Pus. All rights reserved. Made with 🍉 and ❤️</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
